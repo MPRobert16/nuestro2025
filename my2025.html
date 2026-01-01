@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro 2025 ✨</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #ec4899, #8b5cf6);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .timeline {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .event {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+      margin-bottom: 50px;
+      align-items: center;
+    }
+
+    .event img {
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 16px;
+      object-fit: cover;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: all 0.4s ease;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .event {
+      cursor: pointer;
+    }
+
+    .event-content {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 16px;
+    }
+
+    .event-content h2 {
+      margin: 0;
+      color: #f9a8d4;
+    }
+
+    .event-content span {
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 768px) {
+      .event {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nuestro 2025 ❤️</h1>
+    <p>Un año que marcó nuestra historia, contado en algunos recuerdos</p>
+  </header>
+
+  <section class="timeline">
+
+    <div class="event" onclick="toggleImage('img1')">
+      <div class="event-content">
+        <h2>7 de febrero</h2>
+        <span>Haz clic para ver el recuerdo</span>
+        <p>Este fue el dia en donde escalamos la montaña, me acuerdo que en la subida no pude estar contigo en todo momento, pero en la baja si pude estarlo, y aprecio mucho haber podido bajarla contigo, me gustaria tener una experiencia parecida contigo, pero esta vez solo nosotros dos.</p>
+      </div>
+      <img id="img1" src="febrero7.jpeg" alt="7 de febrero" class="hidden" />
+    </div>
+
+    <div class="event" onclick="toggleImage('img2')">
+      <div class="event-content">
+        <h2>14 de marzo</h2>
+        <span>Haz clic para ver el recuerdo</span>
+        <p>El dia de nuestra graduacion del bachillerato, en donde mas pude pasar contigo fue en la entrada, pero igualmente aprecio el recuerdo de estar contigo ese dia .</p>
+      </div>
+      <img id="img2" src="marzo14.jpg" alt="14 de marzo" class="hidden" />
+    </div>
+
+    <div class="event" onclick="toggleImage('img3')">
+      <div class="event-content">
+        <h2>18 de mayo</h2>
+        <span>Haz clic para ver el recuerdo</span>
+        <p>Una de las tantas llamadas que tuvimos, que realmente las aprecio demasiado, porque pasaba tiempo contigo y era demasiado bonit, ya sea viendo una serie, viendo alguna pelicula, o jugando cualquier juego, realmente lo que mas me gusta es pasar el tiempo contigo.</p>
+      </div>
+      <img id="img3" src="mayo18.jpg" alt="18 de mayo" class="hidden" />
+    </div>
+
+    <div class="event" onclick="toggleImage('img4')">
+      <div class="event-content">
+        <h2>28 de junio</h2>
+        <span>Haz clic para ver el recuerdo</span>
+        <p>La salida a la casa de ayala, en donde fue el momento en el cual hubieron mas besos y mas abrazos, y que puede estar todo momento contigo, realmente aprecio demasiado todo ello, pude estar contigo, y es lo que mas me alegra.</p>
+      </div>
+      <img id="img4" src="junio28.jpg" alt="28 de junio" class="hidden" />
+    </div>
+
+    <div class="event" onclick="toggleImage('img5')">
+      <div class="event-content">
+        <h2>6 de septiembre</h2>
+        <span>Haz clic para ver el recuerdo</span>
+        <p>Nuestra ultima salida, de la cual solo fuimos los dos, la aprecio demasiado, ya que pudimos ver la peli, y estaba dandote de comer en la boquita bonita que tienes, (tambien de que te pude dar agua de boca a boca, algo que siempre quise), y la atesoro demasiado, ya que son momentos contigos, pero en fisico, hubieron abrazos y besos, cosas que no se pueden en virtual, y agradezco eso.</p>
+      </div>
+      <img id="img5" src="septiembre6.jpg" alt="6 de septiembre" class="hidden" />
+    </div>
+
+  </section>
+
+  <script>
+    function toggleImage(id) {
+      const img = document.getElementById(id);
+      img.classList.toggle('hidden');
+    }
+
+    function toggleFuture() {
+      const box = document.getElementById('futureMessage');
+      box.classList.toggle('hidden');
+    }
+  </script>
+
+  <section style="text-align:center; margin:60px 20px;">
+    <button onclick="toggleFuture()" style="background:linear-gradient(135deg,#ec4899,#8b5cf6); border:none; color:white; padding:16px 28px; font-size:1.1rem; border-radius:999px; cursor:pointer; box-shadow:0 10px 25px rgba(0,0,0,0.3);">
+      ✨ Mirando a 2026
+    </button>
+
+    <div id="futureMessage" class="hidden" style="max-width:700px; margin:30px auto 0; background:#1e293b; padding:30px; border-radius:20px;">
+      <h2 style="color:#f9a8d4; margin-top:0;">Lo que espero de 2026 contigo</h2>
+      <p>
+        Realmente aprecio todos los detalles vividos en el 2025 ya sean buenos o malos, ya que de todo eso
+        hemos aprendido. 
+        En este nuevo año no espero perfección, espero crecimiento. Espero aprender a escucharte mejor,
+        a cuidar tus sentimientos y a demostrar con hechos lo que siento. Quiero un 2026 donde la comunicación
+        sea más fuerte, donde los errores nos enseñen, y donde construyamos con paciencia
+        algo real y sincero.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Hecho con ❤️ – 31 de diciembre de 2025</p>
+  </footer>
+
+</body>
+</html>
